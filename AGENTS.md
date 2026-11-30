@@ -15,3 +15,5 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Do not use the em dash character in copy or docs.
 - Keep personal data out of logs, URLs, analytics, and API responses. `tests/privacy.test.ts` checks this.
 - Run `npm run check` before committing.
+- Communicate with the owner as succinctly as possible, always.
+- Every page must work well on phones, tablets, and desktop browsers: no horizontal scrolling, readable text, and tap targets usable by touch. Check new and changed pages at phone (390px), tablet (768px), and desktop (1280px) widths before committing.
